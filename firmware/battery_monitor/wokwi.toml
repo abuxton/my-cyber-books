@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = 'build/battery_monitor.ino.hex'
+elf = 'build/battery_monitor.ino.elf'

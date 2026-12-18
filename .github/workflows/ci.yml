@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  firmware:
+    name: Compile and simulate firmware
+    runs-on: ubuntu-latest
+    env:
+      WOKWI_CLI_TOKEN: ${{ secrets.WOKWI_CLI_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - name: Install AVR core
+        run: arduino-cli core install arduino:avr
+      - name: Compile battery_monitor
+        working-directory: firmware/battery_monitor
+        run: arduino-cli compile --fqbn arduino:avr:nano --output-dir build .
+      - name: Simulate in Wokwi
+        # Needs a free WOKWI_CLI_TOKEN repo secret (wokwi.com/dashboard/ci).
+        # Skipped until it is added.
+        if: ${{ env.WOKWI_CLI_TOKEN != '' }}
+        uses: wokwi/wokwi-ci-action@v1
+        with:
+          token: ${{ secrets.WOKWI_CLI_TOKEN }}
+          path: firmware/battery_monitor
+          expect_text: "BATT "
+
+  software:
+    name: Test Pi software
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: software/battery-monitor
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e '.[dev]'
+      - run: ruff check . && ruff format --check .
+      - run: pytest

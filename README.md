@@ -27,7 +27,7 @@ The deck is built three times, carrying parts forward:
 1. **[Desk build](docs/stages/1-desk-build.md)**: Pi 5 on the back of the Touch
    Display 2 in a KKSB stand, mains powered. One OS drive plus the data NVMe.
 2. **[pi-top build](docs/stages/2-pi-top.md)**: the Pi 5 moved into a used
-   pi-top v2/[3] laptop, with the key-switch OS selector and all three OS drives.
+   pi-top laptop (v2/[3] preferred, v1 also works), with the key-switch OS selector and all three OS drives.
 3. **[Sprawl stack](docs/stages/3-sprawl-stack.md)**: everything moved into the
    books, with its own battery and the Arduino battery monitor.
 

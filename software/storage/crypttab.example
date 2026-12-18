@@ -1,0 +1,7 @@
+# /etc/crypttab additions. Prompts for the passphrase at boot.
+
+# --- Debian ---
+data-debian  UUID=REPLACE-P2-LUKS-UUID  none  luks,nofail
+
+# --- Kali ---
+# data-kali  UUID=REPLACE-P3-LUKS-UUID  none  luks,nofail

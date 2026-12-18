@@ -1,0 +1,21 @@
+stage,part,pick,qty,approx_gbp,source,status,notes
+1,Computer,Raspberry Pi 5 4GB,1,105.60,The Pi Hut,to buy,2GB is 74.40 if mostly terminal use
+1,Cooling,Official Pi 5 Active Cooler,1,4.80,The Pi Hut,to buy,
+1,Screen,Raspberry Pi Touch Display 2 7in + 300mm Pi 5 display cable,1,60,The Pi Hut,to buy,cable price GUESS
+1,Keyboard,Keychron B11 Pro foldable (BT / 2.4GHz / wired),1,60,Keychron,to buy,GUESS; dongle avoids re-pairing per OS
+1,Data SSD,1TB NVMe + official M.2 HAT+,1,82,Raspberry Pi,to buy,SSD price GUESS
+1,OS drive,256GB compact USB SSD (Debian),1,35,,to buy,GUESS
+1,Test drive,64GB A2 microSD,1,12,,to buy,GUESS
+1,Power supply,Official 27W USB-C PSU UK plug,1,11.50,The Pi Hut,to buy,
+1,Stand,KKSB display stand for Touch Display 2,1,,KKSB,to buy,
+2,Laptop shell,Used pi-top v2 / [3] with hub + 18V charger,1,65,eBay,to buy,budget 30-100
+2,Power,5V 5A buck converter (18V in),1,15,,to buy,GUESS
+2,Video,Micro-HDMI adapter or flexible ribbon,1,15,,to buy,GUESS
+2,OS drives,256GB compact USB SSD (Kali + test),2,70,,to buy,GUESS
+2,OS selector,USB 3 hub + 3-position break-before-make key/rotary switch + short USB cables,1,37,,to buy,GUESS
+3,Battery,LiPo pack + inline fuse + 5V 5A USB-C PD converter + LiPo charger,1,35,,to buy,GUESS; 3S assumed by firmware defaults
+3,Battery monitor,Arduino Nano or clone,1,10,,to buy,GUESS
+3,Divider,100k + 33k resistors; 220R + red LED,1,1,,to buy,
+3,Case,Neuromancer (Penguin Galaxy 2016) + Count Zero + Mirrorshades hardbacks or donors,3,110,,to buy,GUESS; 1986 firsts are £114+
+3,Case materials,PVA; plywood; aluminium sheet; magnets; dowels; bookcloth,1,,,to buy,
+3,Small parts,Panel-mount USB and microSD extensions; 30mm fan; power button; grommets; screws,1,25,,to buy,GUESS

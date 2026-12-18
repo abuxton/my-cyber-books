@@ -1,0 +1,10 @@
+[Unit]
+Description=Cyberdeck battery monitor (Arduino Nano)
+After=multi-user.target
+
+[Service]
+ExecStart=/usr/local/bin/cyberdeck-battery --port /dev/serial/by-id/REPLACE-WITH-YOUR-NANO
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

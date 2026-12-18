@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "author": "my-cyber-books",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-nano", "id": "nano", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "battery",
+      "top": -120,
+      "left": 20,
+      "attrs": { "value": "800" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_led",
+      "top": 120,
+      "left": 140,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "low_led",
+      "top": 180,
+      "left": 135,
+      "attrs": { "color": "red", "label": "LOW" }
+    }
+  ],
+  "connections": [
+    [ "battery:VCC", "nano:5V", "red", [] ],
+    [ "battery:GND", "nano:GND.1", "black", [] ],
+    [ "battery:SIG", "nano:A0", "green", [] ],
+    [ "nano:3", "r_led:1", "orange", [] ],
+    [ "r_led:2", "low_led:A", "orange", [] ],
+    [ "low_led:C", "nano:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}

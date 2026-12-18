@@ -1,0 +1,18 @@
+# Arduino / Wokwi build output
+build/
+*.hex
+*.elf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editors
+.DS_Store
+*.swp
+.vscode/*
+!.vscode/extensions.json

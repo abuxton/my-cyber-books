@@ -1,0 +1,12 @@
+# /etc/fstab additions. Use the lines for the OS you are in only.
+
+# --- Debian ---
+UUID=REPLACE-SHARED-UUID   /opt/data/shared  ext4  defaults,nofail                      0 2
+/dev/mapper/data-debian    /opt/data/debian  ext4  defaults,nofail                      0 2
+
+# --- Kali ---
+# UUID=REPLACE-SHARED-UUID /opt/data/shared  ext4  defaults,nofail,nosuid,nodev,noexec  0 2
+# /dev/mapper/data-kali    /opt/data/kali    ext4  defaults,nofail                      0 2
+
+# --- Test distros: shared only, read-only ---
+# UUID=REPLACE-SHARED-UUID /opt/data/shared  ext4  ro,nofail,nosuid,nodev,noexec        0 2

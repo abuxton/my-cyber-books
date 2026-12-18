@@ -8,7 +8,8 @@ stage,part,pick,qty,approx_gbp,source,status,notes
 1,Test drive,64GB A2 microSD,1,12,,to buy,GUESS
 1,Power supply,Official 27W USB-C PSU UK plug,1,11.50,The Pi Hut,to buy,
 1,Stand,KKSB display stand for Touch Display 2,1,,KKSB,to buy,
-2,Laptop shell,Used pi-top v2 / [3] with hub + 18V charger,1,65,eBay,to buy,budget 30-100
+2,Laptop shell,Used pi-top v2 / [3] (or v1 / [1]) with hub + 18V charger,1,65,eBay,to buy,budget 30-100; v1 hub features patchy on Pi 5
+2,Hub helper (optional v1),Raspberry Pi Pico + Pico-to-Pi adapter for Pi-Top-Pico-Hack,1,10,The Pi Hut,optional,GUESS; restores power-on/battery/brightness on v1
 2,Power,5V 5A buck converter (18V in),1,15,,to buy,GUESS
 2,Video,Micro-HDMI adapter or flexible ribbon,1,15,,to buy,GUESS
 2,OS drives,256GB compact USB SSD (Kali + test),2,70,,to buy,GUESS
